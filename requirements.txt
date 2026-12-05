@@ -1,0 +1,16 @@
+langchain
+langchain-core
+langchain-community
+langchain-google-genai
+langchain-pinecone
+langchain-huggingface
+pinecone[grpc]
+sentence-transformers
+pypdf
+fastapi
+uvicorn
+jinja2
+python-multipart
+aiofiles
+python-dotenv
+-e .
