@@ -206,4 +206,10 @@ deepwiki
 
 ** using the command pip list you can check which are all packages present in your project and which are all created after running the setup.py file
 
+** always use the os.chdir("..") to make sure which direct you are currently working.
+
+** you can installed versions using pip show langchain-community
+pip show langchain-text-splitters
+pip show pypdf
+
 ** 
